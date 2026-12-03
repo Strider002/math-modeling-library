@@ -1,10 +1,12 @@
 ---
 layout: doc
-bookHome: true
-pageClass: book-home
+pageClass: manual-wide
+aside: false
 outline: false
 editLink: false
 prev: false
 next: false
-title: 建模方法选择
+title: 数学建模方法库
 ---
+
+::portal-home::

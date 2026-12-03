@@ -2,9 +2,9 @@
   "name": "math-modeling-library",
   "repository": "math-modeling-library",
   "title": "数学建模方法库",
-  "description": "用于问题拆解、数据审计、模型选择、求解实现、验证与论文交付；按题型和阶段选择所需方法。",
-  "version": "2.1.0",
-  "prepared": "2026-11-07",
+  "description": "从题面和数据出发，选择方法、实现模型，再用基线和独立验证支撑结论。",
+  "version": "2.2.0",
+  "prepared": "2026-12-04",
   "corrections": [
     {
       "path": "references/知识库/进阶方法/29_线性模型与广义线性模型严谨方法卡.md",
@@ -30,7 +30,7 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "bd900cd082f6e7e133d118a0aa3a0f794b2974be283e7f30f439a0b6f8c61121"
+      "sha256": "ca758eddb7fe7abff5c3b560defc3b8456e603abc220eb548ea394190a7146ef"
     },
     {
       "path": "agents/openai.yaml",
@@ -66,7 +66,11 @@
     },
     {
       "path": "references/工程工具说明.md",
-      "sha256": "9fed62e52d2bb78d44b6845806ec2ac165cf1109ed12342aba16cf3fced6e69b"
+      "sha256": "cdacad11428ecc68a509556316dec79f2e69da254910e8a0dd2f1d39914aa74f"
+    },
+    {
+      "path": "references/方法卡目录.md",
+      "sha256": "abb41e89ff7974a418c60eda939d6291fb3fa3ea8a839a46820c1cd598ebc339"
     },
     {
       "path": "references/来源依据/README.md",
@@ -94,83 +98,83 @@
     },
     {
       "path": "references/知识库/基础方法/01_问题识别与模型选择.md",
-      "sha256": "1b608a7f20704e2cd5ab3ebf2a3d5962fb2fa3b07e7d1364a170bb2806bab4b7"
+      "sha256": "87a4a9788cb394dfb514ca66b673cac5e4418464f473bcac4005743a0ffcbfc8"
     },
     {
       "path": "references/知识库/基础方法/02_数据处理与探索.md",
-      "sha256": "5040c3d5f296dbac686c9c63d12d931957eab168d7226b62ea4607140572c199"
+      "sha256": "a0ab827c4ef30edb69444fc99f91fb0b766028ac04a50c9090a0d5d11f3b31af"
     },
     {
       "path": "references/知识库/基础方法/03_评价与决策模型.md",
-      "sha256": "7b46af1db4804548439ac103a38c12d1e5b67f49a8b6c634f50ed443ce6f8c6d"
+      "sha256": "13dd38b47bf705cf0fe57b06dcce465c31a2a6fc62570fa904438e95f78f6f12"
     },
     {
       "path": "references/知识库/基础方法/04_预测与时间序列.md",
-      "sha256": "aae6ce6623f9ce3e71ae6e9b6b2e415f76660f950667cf53291be0bff88721ba"
+      "sha256": "a3a45c2b72a8b8698c59bb1682e45120c16a219588aab3e96a4b1dcd9a4cedef"
     },
     {
       "path": "references/知识库/基础方法/05_优化模型.md",
-      "sha256": "8d6ddacce9003f131d89fae91b5f4c566a0a196bb1a528e5a96fa2be9499c5dd"
+      "sha256": "fcf719689642f0423d349b0b7bb38d84075cd08af616870e92d7c35c88e8cda3"
     },
     {
       "path": "references/知识库/基础方法/06_分类聚类与机器学习.md",
-      "sha256": "119cefe78085d0ed5aeced7b6499c3f43376e03b2f43131017801cee2b7941af"
+      "sha256": "72a201a4d50b99775aaf91763b9ce9ecb0e6895d287829899a7a1698954030d8"
     },
     {
       "path": "references/知识库/基础方法/07_概率统计与随机模型.md",
-      "sha256": "2e153c250fb1269030b6286b6ebfd3841f757b9734765788b1aeb22919861a37"
+      "sha256": "4d76ad1e84416d19808f9497dbb5810c4355683ec8d7e31c1a0231c540ab7df8"
     },
     {
       "path": "references/知识库/基础方法/08_微分方程与机理模型.md",
-      "sha256": "ab79c0bfb8f26c97f8969a9f7992e58f29b33b21525561802107da3043f60078"
+      "sha256": "0fa93a38e6e4f78585c4bd1d841eaa636c0a17e7c2d37f0fcc2080f0dca58c2e"
     },
     {
       "path": "references/知识库/基础方法/09_图论网络与空间模型.md",
-      "sha256": "d3f65403b47474fdd884eca0f10bdb8daa4192992912761c0829fbc2beb373e5"
+      "sha256": "c4df925c1db1a0dc5fed09e65b680f050457a4c51033fac07bc2ecdcc3d69b83"
     },
     {
       "path": "references/知识库/基础方法/10_仿真模型.md",
-      "sha256": "44c9ec51c12f7f5dfe15020242b7917bc508acd151a30b3e19384dbd518df603"
+      "sha256": "d88099883bf94eaffaaae5f6248ad1a66f01f300679264648acbff176232ee21"
     },
     {
       "path": "references/知识库/基础方法/11_验证敏感性与不确定性.md",
-      "sha256": "9315fb629f3ce9ec61789eca658380fb1a65d22609c11c8710cdd4ac330e1296"
+      "sha256": "1ad74f51fbf19c984640cb571f8d88652fea58ec64a66378444e2939459b23f7"
     },
     {
       "path": "references/知识库/基础方法/12_论文写作与可视化.md",
-      "sha256": "830a5dc2d1f22c3f756ab8b883e3177e759b67871bff7495a41147d9c2c121a8"
+      "sha256": "ecdcc98fea5db94af255ddd4651f1e26b2cebece29b27253d878026b22686a3a"
     },
     {
       "path": "references/知识库/基础方法/13_竞赛工作流与检查清单.md",
-      "sha256": "0682e408f41cbc42c30eec48db354c26664f39c51248ff3a8cc32d86b5e5a521"
+      "sha256": "051692398ded4f0e71b4b18479d0a62f26bf17dcd819587ae757ca81a035e98f"
     },
     {
       "path": "references/知识库/基础方法/14_公式与指标速查.md",
-      "sha256": "10812090862a30a6e1acba8bb166a2c1399e0c4f8bf5ff451b586cfec952c6f2"
+      "sha256": "d02ed739d938b5feabb214f5bf44e9aef83e6215800c00558caf10d85875e6eb"
     },
     {
       "path": "references/知识库/基础方法/15_代码与实验规范.md",
-      "sha256": "f1e300c3677f202ec4ea9240b1868761d50b653c13ad6cca250be9dfd549026e"
+      "sha256": "97f1fbcf71e449aab580c62d84133a001e31ac3c81d71a6dd451d43680cd85df"
     },
     {
       "path": "references/知识库/基础方法/16_插值拟合与数值计算.md",
-      "sha256": "5dbcb35d4901ffb1035549c961c1a81412e183d1f7172ef3aedab488d7485e80"
+      "sha256": "d82daa1e48fc0f939f072d62b9c5ac8706e87d922d2213cccc97a39e6bf94dc3"
     },
     {
       "path": "references/知识库/基础方法/17_因果推断与实验设计.md",
-      "sha256": "b114d12ebcfa771eacf90dd2330a8c75a61b0be685ee6dbece4f6513d5b43599"
+      "sha256": "a2f1514ce62b51fc20c101c0bc3b0f284c174cdcbd715d8a0639d044f96b4e5c"
     },
     {
       "path": "references/知识库/基础方法/18_博弈论与行为决策.md",
-      "sha256": "253cb7bd993ec96b18ca343ec497c5e287188409cccf10439cc02b2a01dcb7a9"
+      "sha256": "9e6dcda18cc313eeddacd4f52eb3757f3fc9ecfa7adb7a051d50233ebe7b0b54"
     },
     {
       "path": "references/知识库/基础方法/19_数学基础与统计理论补充.md",
-      "sha256": "daf0e745d4997b3e2e521d8eae64d6d88c21bc0d7b4a95764be214322679d4c5"
+      "sha256": "781f2e218a1f606af0097935fdd86dc8e008348f8c21845ffa50ba4e1211428a"
     },
     {
       "path": "references/知识库/基础方法/README.md",
-      "sha256": "0c3cda96ba840c0b3675769c8fd1d9bfe61814798e1475bf563290d26cffe4d8"
+      "sha256": "d15ade8c79e38f63dba7a2426420c68189fb0c4678c9756a8182ceb8632b6af0"
     },
     {
       "path": "references/知识库/竞赛论文/20_国赛优秀论文方法论.md",
@@ -186,87 +190,87 @@
     },
     {
       "path": "references/知识库/进阶方法/22_数据分析与数据挖掘进阶.md",
-      "sha256": "4097108824374726167ba6147cc906a57e99e28bdcb211c1dc0ff08c7dd2b7ad"
+      "sha256": "f32758ce20a8353f3cefee84bf0e79c04dbc3aa1649adbd35bab65072a7557e5"
     },
     {
       "path": "references/知识库/进阶方法/23_预测建模进阶.md",
-      "sha256": "46dfceb1b9d3c70a09559e13e5d52343c3ddbd07ab7a19ee367e7264ef0ab220"
+      "sha256": "1d6786deb39e65c48d176c99c5c8b625c53c2c5116d63fe04eb38c13e0dda32c"
     },
     {
       "path": "references/知识库/进阶方法/24_机器学习评审标准.md",
-      "sha256": "9fcb29c498c9dc5127e3ecb08f161295ff60c8726b3a59cf4ca8aaf88c5e88b8"
+      "sha256": "7765afe772f9004722697373cc21cec0a36814e637e09cb58328236487acc447"
     },
     {
       "path": "references/知识库/进阶方法/25_优化建模进阶.md",
-      "sha256": "81cf0991bee90548075f8334f2db3246bb0e2aa86ea3d142e8edc00683410bba"
+      "sha256": "9d8d0de5699be8ad507dd53b02acc9e964ea59d0d7cf681666b2a19ed6a0058f"
     },
     {
       "path": "references/知识库/进阶方法/26_聚类分析严谨方法卡.md",
-      "sha256": "71ea84a7fe0a6d367eaf30523dbd4e6ebc8c0c5b9b4033a909872b8214bcd89c"
+      "sha256": "0fdc5938a925d053ff985c4556b25425ef33031d17bf10b7585e7ba022ccea9e"
     },
     {
       "path": "references/知识库/进阶方法/27_主成分分析严谨方法卡.md",
-      "sha256": "cceae2988d6440851d86a20ca8ae952bcad27a2e6e98e29eccb99e94ba62712e"
+      "sha256": "5a6965f3eda1b4d4712e33bd3c04920515e65660a2352e67195726aafc71e52e"
     },
     {
       "path": "references/知识库/进阶方法/28_多元统计扩展严谨方法卡.md",
-      "sha256": "61c6d951e9aff0b3af9e89619b9d3dfe59d103b60eeb8d9f65a59cccecd6c14b"
+      "sha256": "53d4fdbb3857c531bdd1dda52e21379b8b08ebad2bcba44e99d4372f6a4e2b77"
     },
     {
       "path": "references/知识库/进阶方法/29_线性模型与广义线性模型严谨方法卡.md",
-      "sha256": "5404b9cd6c07d2090df1d940d54169e28aabf763704678a00e8ce19f8131fbab"
+      "sha256": "d1d7c50006804edb16af61e6ca00fdadfed5dc3c51128d359f17a2b7dc6d0c02"
     },
     {
       "path": "references/知识库/进阶方法/30_Expectorpatro全站知识映射与使用边界.md",
-      "sha256": "6c7f5aba5a67a62297f102769ae265850b7af7e9fd7fa3b65f4acfab22bd4e5a"
+      "sha256": "0103e770af2aa51998c0a239f0f2986ff9aac7daf6016222bb5ca86cba3bddbb"
     },
     {
       "path": "references/知识库/进阶方法/31_树模型与集成学习严谨方法卡.md",
-      "sha256": "95f9dd8f1529b1615dbfc308cd6560ed44262fd23819da045d0c69c3907cfe8d"
+      "sha256": "6a55eb3c9e0e1b4fb37b289a8f0346f25a0e6111d398a09cb9c37075d4de3d50"
     },
     {
       "path": "references/知识库/进阶方法/32_神经网络严谨方法卡.md",
-      "sha256": "a50002b2e712c97c02d9834aac3fbb710422aa786bb625e8c94c88144149250c"
+      "sha256": "dbfe211cd4c631c4f1eb5bd56bf472280643a984cfea839ad76a5e28543e938c"
     },
     {
       "path": "references/知识库/进阶方法/33_EM算法与潜变量模型严谨方法卡.md",
-      "sha256": "465a8f997b857726d30f8e8d0ad6f4aacf3962b0e0dc50b7f7b1ab25127a247f"
+      "sha256": "d2aad4904958eceb54b3a9850b40239ab6d4d9b8ec1d535b3479e42140b3d7e5"
     },
     {
       "path": "references/知识库/进阶方法/34_国赛C题数据驱动建模方法卡.md",
-      "sha256": "7b62ab706f8842e61dac084f8ca9df9b88c1a3ae723070e22e5174fba82eb7a4"
+      "sha256": "39f9a8892213e29ac4371114e1f0a2d771b1f33d8c0425e33df1cefbf9306b7a"
     },
     {
       "path": "references/知识库/进阶方法/35A_回归模型完整方法索引.md",
-      "sha256": "f4d33a947615a6f3daa4466de8daf2f70aa42f1da7235bb5b7bbba0b6b355840"
+      "sha256": "0bfebb027e9f4833dc29a35c9f2e8bab87675dbc631f23f7ed9876daf14607ae"
     },
     {
       "path": "references/知识库/进阶方法/35_回归模型选择与方法总览.md",
-      "sha256": "b3189e3f0d1458ab8bbbcbb367e6880bfec135a837cc80ab094b5167a28db775"
+      "sha256": "3d1942981bce97ff6983b52c832cdf65a19f48b870fba6469b92bff8d90f9174"
     },
     {
       "path": "references/知识库/进阶方法/36_AB题机理建模与仿真方法卡.md",
-      "sha256": "054733b2197582c63e68cf521b95346e295580921fb16fd2f2857111b2ccfda7"
+      "sha256": "86f905dbb8406a310f3d185daeb09fe13b361db9b211d118017d8094507a268c"
     },
     {
       "path": "references/知识库/进阶方法/37_文本数据建模方法卡.md",
-      "sha256": "07b3f9913cbb625af17286575b56961d3a0a7b80f86009c6485fc6bfeed279c0"
+      "sha256": "00d95034284c7ecfaab24ec6d387ac5fcfaf4e3e011b1e4cd38fc1d5bd621325"
     },
     {
       "path": "references/知识库/进阶方法/38_信号处理与频谱建模方法卡.md",
-      "sha256": "bb2608ba7d8c521f582f288f9a209a60c7a0918afa0b4fe22c4aa0c3cabe368e"
+      "sha256": "97374bae38f3003319f5ff777ecbfe391bc8cc6d14d9c335b78baf2dfcca6e67"
     },
     {
       "path": "references/知识库/进阶方法/39_图像数据建模方法卡.md",
-      "sha256": "0fc7d4b0bc5e7de36c7eeadc29a9c271adf0787c364514a8f2959aa2d43dd114"
+      "sha256": "f8089bcb6930b8454b1aa84b5f80f94b674a3c368fac49c1f89eba1ebb5eaa90"
     },
     {
       "path": "references/知识库/进阶方法/40_敏感性分析与稳定性诊断方法卡.md",
-      "sha256": "7e961837f0de2c69051cae9a60d905eb8420e1c45f329b9f0f4a1795353ec834"
+      "sha256": "644b78c1035c9ef4da47bfeae029c8f8a8ea74d07104819993c885dbd107e2b9"
     },
     {
       "path": "references/知识库/进阶方法/README.md",
-      "sha256": "d407774c7e48df0f617b3d0e26d3604d24f63635f4d5b41a0ca83e133adb897c"
+      "sha256": "1db9c934a6f035ae67d3392b3bf88cce0a2ceea740072e043bf69bbbb431065a"
     },
     {
       "path": "references/竞赛规则核对.md",
@@ -306,7 +310,7 @@
     },
     {
       "path": "references/阅读导航.md",
-      "sha256": "6931d46890fd2861142dbb0dc4a8e728f0b3c38088ff7b3fbd83d194e422591d"
+      "sha256": "7524f4f8596ac572783b7e981b0fa3e472f1f21cf5b63ad6c269e2c368332a10"
     },
     {
       "path": "references/项目经验/README.md",
@@ -397,6 +401,10 @@
       "sha256": "8ce9f504003f36bf274ad591ea3701b79fb5c88da564a521a962fcc50b1d98c1"
     },
     {
+      "path": "scripts/route_knowledge.py",
+      "sha256": "ade36486b24b160bc26c78d20e74e2d4b92c82d27e2acff49065a568389de6fd"
+    },
+    {
       "path": "scripts/validate_skill_package.ps1",
       "sha256": "fd0c4048c1710116c621bca6ca620e8c1249fb8683535b1cc842de326d0e6cc7"
     },
@@ -410,19 +418,19 @@
     },
     {
       "path": "前沿算法/IceNODE_动力学与符号解释.md",
-      "sha256": "a99c791119dc494cf7be2cfd81d50eea64924e23a373b9c2a92320f2ecad7775"
+      "sha256": "81507da5ad204c442ca774e3280f462fc2da507ea109c225b341c38d003a3013"
     },
     {
       "path": "前沿算法/MFTabPFN_多保真回归.md",
-      "sha256": "c25f8217d426b96f7f686d916c4263b6dc0eab05b4a14cfe324853c04ee94439"
+      "sha256": "035998e738865284fdf9cadf5cac41158d1f5600e8ee19fe076138fd043fc0c8"
     },
     {
       "path": "前沿算法/README.md",
-      "sha256": "5a9f02d5c5d847adfede983b6944ff96de733fdfae9d19cad554dd6e8694fee9"
+      "sha256": "f9c18b4301e0c79896c2629a4cac40607744b8758e32febbd7bea710e36c64dc"
     },
     {
       "path": "前沿算法/RankReg_排序与回归.md",
-      "sha256": "65536ce40b2d1a8bdd24383099e659374097abd8ff593fb4259464c5010e935c"
+      "sha256": "10434e83d5456d02ce319e98835244ca08c073cca35ef6c932d8e7d68f592275"
     },
     {
       "path": "前沿算法/catalog.json",
@@ -430,7 +438,7 @@
     },
     {
       "path": "前沿算法/评价目标反例/README.md",
-      "sha256": "d8afae50e66829f50aafd1c771c2b6a3862ecdebb7b31d03d7f864fbad95f595"
+      "sha256": "9a9066321ec7157817b768163a51c4dae7d5d7f9912548b2e52f3336cf15d658"
     },
     {
       "path": "前沿算法/评价目标反例/figure-manifest.json",
@@ -466,7 +474,7 @@
     },
     {
       "path": "前沿算法/近期论文追踪.md",
-      "sha256": "9004f4dd965393220f796506e7425d09ad63b34e5b1fbc39fe32f8d0485e2a70"
+      "sha256": "119a8b14fb1a739ddedfe4f907addbd54c59ab509aa1eebc4d70dc5ce2e39383"
     }
   ],
   "sync": {
